@@ -1,20 +1,20 @@
 {
-  "name": "milescoder",
-  "package": "milescoder",
-  "version": "1.0.0",
-  "title": "مكتبة milescoder — مكتبة milescoder للغة APL للغة APL",
-  "description": "مكتبة milescoder للغة APL. كلمات عربية للغة APL تلف حزمة milescoder.",
-  "entry": "milescoder_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "milescoder"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "milescoder"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-milescoder"
+ "name": "milescoder",
+ "package": "milescoder",
+ "version": "1.0.0",
+ "title": "مكتبة milescoder للغة APL",
+ "description": "مكتبة milescoder للغة APL. كلمات عربية للغة APL تلف حزمة milescoder.",
+ "entry": "milescoder_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "milescoder"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "milescoder"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-milescoder"
 }
