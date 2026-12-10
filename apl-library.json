@@ -3,7 +3,7 @@
  "package": "milescoder",
  "version": "1.0.0",
  "title": "مكتبة milescoder للغة APL",
- "description": "مكتبة milescoder للغة APL. كلمات عربية للغة APL تلف حزمة milescoder.",
+ "description": "ترميز صيغ MILES الكيميائية وفكّها بأسماء عربية: البناء والتحليل.",
  "entry": "milescoder_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
